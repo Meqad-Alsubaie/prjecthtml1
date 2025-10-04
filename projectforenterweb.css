@@ -1,0 +1,37 @@
+.desine{
+    padding: 15px 25px;
+    border-radius: 50px 50px 75px 75px;
+   gap: 10px;
+}
+.headr{
+    display: flex;
+    justify-content: space-between;
+}
+
+.diveder{
+    border-radius: 15px;
+    padding-bottom: 30px;
+    border-radius: 50px 50px 100px 100px;
+}
+.diveder input{
+     border-radius: 50px 50px 50px 50px;
+     outline: none;
+}
+.entry{
+    border-radius: 70px 70px 70px 70px;
+    color: white;
+    background-color: blue;
+    
+}
+.entry:hover{
+    background-color:green; 
+}
+.entry2{
+    border-radius: 70px 70px 70px 70px;
+    color: white;
+    background-color: blue;
+    
+}
+.entry2:hover{
+    background-color:red; 
+}
